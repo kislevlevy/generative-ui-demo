@@ -55,7 +55,7 @@ export function WeatherToday({ data }: { data: WeatherTodayData }) {
           <CardTitle className="flex items-center justify-between text-2xl">
             <div>
               <div className="text-lg font-normal text-blue-100">
-                Today's Weather
+                Today&apos;s Weather
               </div>
               <div>{data.location}</div>
             </div>
